@@ -53,25 +53,53 @@
             <div class="card-grid">
 
                 <div class="project-card">
-                    <div class="project-img">
-                        <img src="./img/tic_tac_toe.png" alt="Tic Tac Toe console game">
+                    <div class="project-img project-img--icon">
+                        <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
+                        <p class="project-img-note">Preview not available yet</p>
                     </div>
                     <div class="project-body">
                         <div class="project-top">
-                            <h3>Tic Tac Toe</h3>
-                            <span class="project-date">Nov – Dec 2025</span>
+                            <h3>ApplyTrack</h3>
+                            <span class="project-date">Nov 2026 – Present</span>
                         </div>
-                        <p class="project-stack">Java</p>
-                        <p class="project-desc">Developed a console-based game with a randomized computer opponent, win/tie detection across rows, columns, and diagonals, and input validation using exception handling</p>
-                        <p class="project-desc">Persisted win/loss/tie statistics across rounds using file I/O</p>
+                        <p class="project-stack">SvelteKit · TypeScript · Supabase</p>
+                        <p class="project-desc">Building a full-stack internship and co-op tracker with SvelteKit and Supabase, where users save job applications and move them through stages on a Kanban board</p>
+                        <p class="project-desc">Designing a PostgreSQL database in Supabase for applications, status history and notes, with login and row-level security so each user only sees their own data</p>
                         <div class="tags">
-                            <span>Java</span>
-                            <span>Methods</span>
-                            <span>2D Arrays</span>
-                            <span>File I/O</span>
+                            <span>SvelteKit</span>
+                            <span>TypeScript</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
                         </div>
                         <div class="btn-row">
-                            <a href="https://github.com/Thang-H-Pham/Tic-Tac-Toe" target="_blank" class="btn btn-small">
+                            <a href="https://github.com/Thang-H-Pham/ApplyTrackApp" target="_blank" class="btn btn-small">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img project-img--dark">
+                        <img src="./img/hybrid-file-sharing.svg" alt="Architecture diagram: a central server and two clients, with a file downloaded directly peer to peer">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Hybrid File Sharing</h3>
+                            <span class="project-date">Nov 2026</span>
+                        </div>
+                        <p class="project-stack">Python · TCP/UDP Sockets · pytest</p>
+                        <p class="project-desc">Built a multithreaded TCP server for a 2-person hybrid file-sharing system, with a lock-protected cache of uploaded and peer-shared files and input validation to prevent crashes from invalid commands</p>
+                        <p class="project-desc">Implemented registration and login with PBKDF2-SHA256 salted password hashing (100,000 iterations) and 1-hour session IDs (cookies) for reconnecting without a password</p>
+                        <p class="project-desc">Enabled direct peer-to-peer downloads: the server tracks which peer holds each file and returns its IP. Added UDP broadcast discovery and 59 pytest tests covering authentication, transfers and error handling</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Sockets</span>
+                            <span>Multithreading</span>
+                            <span>pytest</span>
+                        </div>
+                        <div class="btn-row">
+                            <a href="https://github.com/Thang-H-Pham/Hybrid_File_Sharing" target="_blank" class="btn btn-small">
                                 <i class="fa-brands fa-github"></i> GitHub
                             </a>
                         </div>
@@ -84,20 +112,45 @@
                     </div>
                     <div class="project-body">
                         <div class="project-top">
-                            <h3>Responsive Portfolio Website</h3>
-                            <span class="project-date">April 2026 – Present</span>
+                            <h3>Portfolio Website</h3>
+                            <span class="project-date">Apr 2026</span>
                         </div>
                         <p class="project-stack">HTML · CSS · JavaScript</p>
-                        <p class="project-desc">Built and deployed a responsive portfolio from scratch with modular CSS and custom breakpoints for mobile, tablet, and desktop</p>
-                        <p class="project-desc">Rebuilt the site with Claude Code, replacing a 783-line breakpoint stylesheet with a mobile-first layout and running headless Chrome checks at seven screen widths from 360px to 1920px</p>
-                        <p class="project-desc">Integrated an EmailJS contact form with client-side validation, enabling direct messages without a backend server</p>
+                        <p class="project-desc">Built and deployed a responsive portfolio site with vanilla HTML, CSS and JavaScript, and added a contact form through EmailJS with client-side validation, so visitors can send messages without a backend server</p>
+                        <p class="project-desc">Rebuilt the site with Claude Code into four pages with a hamburger menu, replacing a 784-line breakpoint stylesheet with a mobile-first layout, then ran headless Chrome checks at seven screen widths (360–1920px)</p>
                         <div class="tags">
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
+                            <span>EmailJS</span>
                         </div>
                         <div class="btn-row">
                             <a href="https://github.com/Thang-H-Pham/thangpham" target="_blank" class="btn btn-small">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="./img/tic_tac_toe.png" alt="Tic Tac Toe console game">
+                    </div>
+                    <div class="project-body">
+                        <div class="project-top">
+                            <h3>Tic Tac Toe</h3>
+                            <span class="project-date">Dec 2025</span>
+                        </div>
+                        <p class="project-stack">Java</p>
+                        <p class="project-desc">Built a console game in Java where the player faces a computer opponent that picks random open squares, with win detection across rows, columns and diagonals and tie detection on a full board</p>
+                        <p class="project-desc">Validated input via exception handling and a taken-squares list, rejecting invalid and repeated moves</p>
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>2D Arrays</span>
+                            <span>Exception Handling</span>
+                        </div>
+                        <div class="btn-row">
+                            <a href="https://github.com/Thang-H-Pham/Tic-Tac-Toe" target="_blank" class="btn btn-small">
                                 <i class="fa-brands fa-github"></i> GitHub
                             </a>
                         </div>
@@ -122,34 +175,18 @@
                     </div>
                     <p class="exp-company"><i class="fa-solid fa-building"></i> HackBoston</p>
                     <p class="exp-location"><i class="fa-solid fa-location-dot"></i> Boston, MA · Hybrid</p>
-                    <p class="exp-desc">Building the team page of the HackBoston website as part of the tech team.</p>
+                    <p class="exp-desc">Building pages for the official HackBoston hackathon website as part of the tech team.</p>
                     <ul class="exp-list">
-                        <li>Design and build the HackBoston team page using Svelte, TypeScript, and Tailwind CSS, with a responsive layout for 7 member profiles (names and roles) across mobile and desktop.</li>
-                        <li>Iterate on color scheme and typography based on team feedback to align the page with the site's visual identity.</li>
+                        <li>Built 4 pages (Team, Sponsors, Tracks &amp; Prizes, Privacy Policy) for the official HackBoston hackathon website using Svelte, TypeScript and Tailwind CSS, each merged through a GitHub pull request.</li>
+                        <li>Turned Figma designs into responsive layouts for mobile and desktop, including a downloadable sponsorship prospectus and a shared page header component reused across pages.</li>
+                        <li>Revised pages after code and design review from the tech team, refining layout, colors and typography to match the site's visual identity.</li>
                     </ul>
                     <div class="tags">
                         <span>Svelte</span>
                         <span>TypeScript</span>
                         <span>Tailwind CSS</span>
-                    </div>
-                </div>
-
-                <div class="exp-card">
-                    <div class="exp-top">
-                        <h3>Code-A-Thon Competitor</h3>
-                        <span class="exp-badge">Jan 2026</span>
-                    </div>
-                    <p class="exp-company"><i class="fa-solid fa-building"></i> CodeWIT</p>
-                    <p class="exp-location"><i class="fa-solid fa-location-dot"></i> Boston, MA · On-site</p>
-                    <p class="exp-desc">Participated in CodeWIT, Wentworth's annual coding competition.</p>
-                    <ul class="exp-list">
-                        <li>Solved 22 of 50 mixed-difficulty Java problems in a full-day, self-paced HackerRank challenge open to Wentworth students of all class years</li>
-                        <li>Applied arrays, ArrayLists, and exception handling to design, test, and debug solutions under time constraints</li>
-                    </ul>
-                    <div class="tags">
-                        <span>Java</span>
-                        <span>Problem Solving</span>
-                        <span>Data Structures</span>
+                        <span>Figma</span>
+                        <span>GitHub</span>
                     </div>
                 </div>
 

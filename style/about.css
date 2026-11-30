@@ -64,6 +64,79 @@
     margin-top: 8px;
 }
 
+/* ========================== EDUCATION ========================== */
+.edu-card {
+    padding: clamp(18px, 2.5vw, 28px);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+}
+
+.edu-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px 10px;
+    margin-bottom: 8px;
+}
+
+.edu-top h3 {
+    margin: 0;
+    font-size: clamp(18px, 2vw, 22px);
+    font-weight: 700;
+}
+
+.edu-badge {
+    padding: 3px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-line);
+    border-radius: 20px;
+}
+
+.edu-degree {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--gold);
+}
+
+.edu-meta {
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.edu-meta i {
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.edu-line {
+    margin: 0 0 8px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.edu-courses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.edu-courses span {
+    padding: 4px 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+}
+
 /* ========================== SKILLS ========================== */
 .skills-grid {
     display: grid;
@@ -95,7 +168,7 @@
 .skill-item {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     min-width: 0;
     padding: 8px 4px;
     border-radius: 10px;
@@ -110,7 +183,8 @@
 .skill-item img,
 .skill-item i {
     flex-shrink: 0;
-    width: 28px;
+    /* Wide enough for 640-unit-wide FontAwesome glyphs (network-wired, code, wave-square) at 28px */
+    width: 36px;
 }
 
 .skill-item img {

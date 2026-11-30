@@ -135,11 +135,41 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
-    transition: transform 0.3s ease;
 }
 
-.project-card:hover .project-img img {
-    transform: scale(1.05);
+/* Full-bleed dark illustrations: no light edge showing around the image */
+.project-img--dark {
+    background: var(--navy-dark);
+}
+
+.project-img--dark img {
+    object-fit: cover;
+}
+
+/* Icon banner for projects without a screenshot yet */
+.project-img--icon {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+}
+
+.project-img--icon i {
+    font-size: clamp(56px, 8vw, 80px);
+    color: var(--gold);
+}
+
+.project-img-note {
+    margin: 0;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px dashed var(--gold-line);
+    border-radius: 20px;
 }
 
 .project-body {
@@ -175,5 +205,10 @@
 @media (min-width: 960px) {
     .card-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* A lone card (e.g. one experience) spans the full row instead of leaving a gap */
+    .card-grid > :only-child {
+        grid-column: 1 / -1;
     }
 }
