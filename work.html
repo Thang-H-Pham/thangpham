@@ -91,7 +91,7 @@
                         <p class="project-stack">Python · TCP/UDP Sockets · pytest</p>
                         <p class="project-desc">Built a multithreaded TCP server for a 2-person hybrid file-sharing system, with a lock-protected cache of uploaded and peer-shared files and input validation to prevent crashes from invalid commands</p>
                         <p class="project-desc">Implemented registration and login with PBKDF2-SHA256 salted password hashing (100,000 iterations) and 1-hour session IDs (cookies) for reconnecting without a password</p>
-                        <p class="project-desc">Enabled direct peer-to-peer downloads: the server tracks which peer holds each file and returns its IP. Added UDP broadcast discovery and 59 pytest tests covering authentication, transfers and error handling</p>
+                        <p class="project-desc">Wrote 59 pytest tests covering registration, login, sessions, file transfers and error handling, and integrated a teammate's peer-to-peer download feature into the server</p>
                         <div class="tags">
                             <span>Python</span>
                             <span>Sockets</span>
@@ -107,8 +107,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-img">
-                        <img src="./img/portfolio-project.png?v=2" alt="Responsive Portfolio Website">
+                    <div class="project-img project-img--dark">
+                        <img src="./img/portfolio-project.png?v=3" alt="Responsive Portfolio Website">
                     </div>
                     <div class="project-body">
                         <div class="project-top">
@@ -117,7 +117,7 @@
                         </div>
                         <p class="project-stack">HTML · CSS · JavaScript</p>
                         <p class="project-desc">Built and deployed a responsive portfolio site with vanilla HTML, CSS and JavaScript, and added a contact form through EmailJS with client-side validation, so visitors can send messages without a backend server</p>
-                        <p class="project-desc">Rebuilt the site with Claude Code into four pages with a hamburger menu, replacing a 784-line breakpoint stylesheet with a mobile-first layout, then ran headless Chrome checks at seven screen widths (360–1920px)</p>
+                        <p class="project-desc">Rebuilt the site with Claude Code into four pages, replacing a 784-line breakpoint stylesheet with a mobile-first layout and adding an accessible hamburger menu (ARIA labels, Esc to close), tested at seven screen widths (360–1920px)</p>
                         <div class="tags">
                             <span>HTML</span>
                             <span>CSS</span>
