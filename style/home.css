@@ -15,8 +15,54 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 18px;
+    gap: 22px;
     text-align: center;
+}
+
+/* Availability pill */
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    white-space: nowrap;
+    font-weight: 600;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-line);
+    border-radius: 999px;
+}
+
+.status .dot {
+    position: relative;
+    flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    background: #4ade80;
+    border-radius: 50%;
+}
+
+.status .dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #4ade80;
+    animation: status-ping 2s ease-out infinite;
+}
+
+@keyframes status-ping {
+    0%   { transform: scale(1);   opacity: 0.6; }
+    100% { transform: scale(2.6); opacity: 0; }
+}
+
+/* Name block */
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .hero-text .eyebrow {
@@ -28,34 +74,98 @@ main {
 
 .hero-text h1 {
     margin: 0;
-    font-size: clamp(32px, 5vw, 58px);
+    font-size: clamp(40px, 6vw, 76px);
     font-weight: 800;
-    line-height: 1.05;
+    line-height: 1;
+    letter-spacing: -0.01em;
     text-transform: uppercase;
 }
 
+.hero-text .role {
+    margin: 4px 0 0;
+    font-size: clamp(16px, 1.8vw, 20px);
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--gold);
+}
+
 .hero-text .summary {
-    max-width: 56ch;
+    max-width: 52ch;
     margin: 0;
     font-size: clamp(15px, 1.6vw, 18px);
     line-height: 1.65;
     color: var(--text-muted);
 }
 
-.hero-text .seeking {
-    max-width: 56ch;
+/* Proof chips */
+.hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
     margin: 0;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.5;
+    padding: 0;
+    list-style: none;
+}
+
+.hero-chips li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+}
+
+.hero-chips i {
+    font-size: 12px;
     color: var(--gold);
 }
 
-.hero-text .btn-row {
+/* Buttons + icon links */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     justify-content: center;
-    margin-top: 8px;
+    gap: 14px 18px;
+    margin-top: 4px;
 }
 
+.hero-actions .btn-row {
+    justify-content: center;
+}
+
+.icon-links {
+    display: flex;
+    gap: 12px;
+}
+
+.icon-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.icon-link:hover,
+.icon-link:focus-visible {
+    color: var(--navy-dark);
+    background: var(--gold);
+    transform: translateY(-2px);
+}
+
+/* Photo */
 .hero-photo {
     order: 1;
     display: flex;
@@ -64,10 +174,44 @@ main {
 
 .hero-photo img {
     width: min(100%, 300px);
-    aspect-ratio: 9 / 11;
+    /* 3:4 trims the wall at both sides of the square source so the suit reaches the bottom corners */
+    aspect-ratio: 3 / 4;
     object-fit: cover;
     object-position: top;
     border-radius: 30px;
+    /* Medium drop shadow lifts the photo off the navy background */
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.25),
+        0 24px 48px -12px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .status .dot::after {
+        animation: none;
+    }
+}
+
+@media (min-width: 640px) {
+    .status {
+        gap: 10px;
+        padding: 6px 14px;
+        font-size: 14px;
+    }
+
+    /* Two deliberate lines: school, then goal (phones keep one flowing line with the "·") */
+    .hero-text .role span {
+        display: block;
+        white-space: nowrap;
+    }
+
+    .hero-text .role .sep {
+        display: none;
+    }
+
+    /* Keep the name on one balanced line */
+    .hero-text h1 {
+        white-space: nowrap;
+    }
 }
 
 @media (min-width: 960px) {
@@ -82,7 +226,9 @@ main {
         text-align: left;
     }
 
-    .hero-text .btn-row {
+    .hero-chips,
+    .hero-actions,
+    .hero-actions .btn-row {
         justify-content: flex-start;
     }
 
@@ -91,6 +237,6 @@ main {
     }
 
     .hero-photo img {
-        width: min(100%, 420px);
+        width: min(100%, 400px);
     }
 }

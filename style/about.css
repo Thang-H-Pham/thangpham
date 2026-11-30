@@ -1,8 +1,10 @@
 /* ========================== BIO ========================== */
+/* One centred column at every width: photo, name, story, skills, buttons */
 .bio {
-    display: grid;
-    gap: clamp(28px, 5vw, 60px);
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    gap: clamp(24px, 4vw, 36px);
     padding-bottom: var(--section-space);
 }
 
@@ -12,12 +14,12 @@
 }
 
 .bio-photo img {
-    width: min(100%, 260px);
+    width: clamp(180px, 40vw, 260px);
     aspect-ratio: 1;
     object-fit: cover;
     object-position: top;
     border-radius: 50%;
-    border: clamp(8px, 1.2vw, 15px) solid var(--gold);
+    border: clamp(6px, 1vw, 10px) solid var(--gold);
 }
 
 .bio-photo img:hover {
@@ -27,36 +29,120 @@
 .bio-text {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 14px;
+    width: 100%;
+    max-width: 780px;
     text-align: center;
 }
 
 .bio-text p {
+    max-width: 62ch;
     margin: 0;
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: clamp(15px, 1.6vw, 16px);
+    line-height: 1.65;
     color: var(--text-muted);
 }
 
-.bio-text .name,
-.bio-text .role {
-    font-size: clamp(16px, 2vw, 20px);
-    font-weight: 600;
-}
-
 .bio-text .name {
+    font-size: clamp(22px, 3vw, 28px);
+    font-weight: 700;
     color: var(--text);
 }
 
 .bio-text .role {
+    margin-top: -4px;
+    font-size: clamp(15px, 1.8vw, 18px);
+    font-weight: 600;
     color: var(--gold);
 }
 
+/* Each half stays whole; on narrow phones the line breaks at the "·" */
+.bio-text .role span {
+    white-space: nowrap;
+}
+
+.bio-text .role i {
+    margin-left: 4px;
+    font-size: 0.9em;
+}
+
 .bio-divider {
+    align-self: stretch;
     height: 2px;
-    margin-block: 8px;
+    margin-block: 6px;
     background-color: rgba(255, 255, 255, 0.5);
     border-radius: 2px;
+}
+
+/* Project list: a left-aligned card inside the centred column so bullets read cleanly */
+.bio-projects {
+    width: 100%;
+    max-width: 62ch;
+    padding: clamp(14px, 2.5vw, 20px) clamp(16px, 3vw, 24px);
+    text-align: left;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+}
+
+.bio-projects p {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.bio-projects ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding-left: 20px;
+    font-size: clamp(14px, 1.5vw, 15px);
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.bio-projects li::marker {
+    color: var(--gold);
+}
+
+/* Top skills: label + chips, wraps on narrow screens */
+.top-skills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 12px;
+    margin-top: 4px;
+}
+
+.top-skills-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.top-skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.top-skills li {
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-line);
+    border-radius: 20px;
 }
 
 .bio-text .btn-row {
@@ -259,22 +345,6 @@
 }
 
 @media (min-width: 960px) {
-    .bio {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .bio-photo img {
-        width: min(100%, 420px);
-    }
-
-    .bio-text {
-        text-align: left;
-    }
-
-    .bio-text .btn-row {
-        justify-content: flex-start;
-    }
-
     /* Four groups: 2 x 2 keeps every card the same width with no gap in the last row */
     .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));

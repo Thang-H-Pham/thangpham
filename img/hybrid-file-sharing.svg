@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Architecture diagram: a central server and two clients, with a file downloaded directly peer to peer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#011C40"/>
-      <stop offset="1" stop-color="#023859"/>
+      <stop offset="0" stop-color="#0A1422"/>
+      <stop offset="1" stop-color="#0F1B2D"/>
     </linearGradient>
     <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="2" fill="#cce0f0" opacity="0.10"/>
+      <circle cx="2" cy="2" r="2" fill="#AEBDCE" opacity="0.10"/>
     </pattern>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFC857" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#FFC857" stop-opacity="0"/>
+      <stop offset="0" stop-color="#7FB2E5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7FB2E5" stop-opacity="0"/>
     </radialGradient>
     <marker id="head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto">
-      <path d="M0 0 L10 5 L0 10 z" fill="#FFC857"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="#7FB2E5"/>
     </marker>
     <marker id="headBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#cce0f0" opacity="0.75"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="#AEBDCE" opacity="0.75"/>
     </marker>
     <style>
       text { font-family: Lexend, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
       .box { fill: #0b2a4f; stroke-width: 4; }
       .label { fill: #ffffff; font-size: 52px; font-weight: 700; text-anchor: middle; }
-      .sub { fill: #cce0f0; font-size: 30px; font-weight: 500; text-anchor: middle; opacity: 0.85; }
-      .gold { fill: #FFC857; }
-      .ctl { stroke: #cce0f0; stroke-width: 5; stroke-dasharray: 14 12; fill: none; opacity: 0.7; }
+      .sub { fill: #AEBDCE; font-size: 30px; font-weight: 500; text-anchor: middle; opacity: 0.85; }
+      .gold { fill: #7FB2E5; }
+      .ctl { stroke: #AEBDCE; stroke-width: 5; stroke-dasharray: 14 12; fill: none; opacity: 0.7; }
     </style>
   </defs>
 
@@ -39,9 +39,9 @@
 
   <!-- Server -->
   <g>
-    <rect class="box" x="610" y="70" width="380" height="265" rx="28" stroke="#FFC857"/>
+    <rect class="box" x="610" y="70" width="380" height="265" rx="28" stroke="#7FB2E5"/>
     <!-- rack -->
-    <g fill="none" stroke="#FFC857" stroke-width="5">
+    <g fill="none" stroke="#7FB2E5" stroke-width="5">
       <rect x="715" y="105" width="170" height="40" rx="8"/>
       <rect x="715" y="155" width="170" height="40" rx="8"/>
       <rect x="715" y="205" width="170" height="40" rx="8"/>
@@ -49,20 +49,20 @@
     <g class="gold">
       <circle cx="740" cy="125" r="6"/><circle cx="740" cy="175" r="6"/><circle cx="740" cy="225" r="6"/>
     </g>
-    <g stroke="#cce0f0" stroke-width="5" stroke-linecap="round" opacity="0.6">
+    <g stroke="#AEBDCE" stroke-width="5" stroke-linecap="round" opacity="0.6">
       <line x1="800" y1="125" x2="860" y2="125"/><line x1="800" y1="175" x2="860" y2="175"/><line x1="800" y1="225" x2="860" y2="225"/>
     </g>
     <text class="label" x="800" y="302" style="font-size:44px">server.py</text>
     <!-- padlock badge: lock-protected cache -->
     <g transform="translate(990 70)">
-      <circle r="38" fill="#011C40" stroke="#FFC857" stroke-width="4"/>
-      <path d="M-12 -4 v-8 a12 12 0 0 1 24 0 v8" fill="none" stroke="#FFC857" stroke-width="5"/>
-      <rect x="-18" y="-5" width="36" height="26" rx="5" fill="#FFC857"/>
+      <circle r="38" fill="#0A1422" stroke="#7FB2E5" stroke-width="4"/>
+      <path d="M-12 -4 v-8 a12 12 0 0 1 24 0 v8" fill="none" stroke="#7FB2E5" stroke-width="5"/>
+      <rect x="-18" y="-5" width="36" height="26" rx="5" fill="#7FB2E5"/>
     </g>
   </g>
 
   <!-- UDP discovery waves (subtle) -->
-  <g fill="none" stroke="#cce0f0" stroke-width="4" stroke-linecap="round" opacity="0.35">
+  <g fill="none" stroke="#AEBDCE" stroke-width="4" stroke-linecap="round" opacity="0.35">
     <path d="M1478 600 a60 60 0 0 1 0 100"/>
     <path d="M1505 575 a95 95 0 0 1 0 150"/>
     <path d="M1532 550 a130 130 0 0 1 0 200"/>
@@ -70,33 +70,33 @@
 
   <!-- Clients -->
   <g>
-    <rect class="box" x="150" y="515" width="360" height="270" rx="28" stroke="#cce0f0" stroke-opacity="0.55"/>
-    <g transform="translate(330 610)" fill="none" stroke="#cce0f0" stroke-width="6" stroke-linejoin="round">
+    <rect class="box" x="150" y="515" width="360" height="270" rx="28" stroke="#AEBDCE" stroke-opacity="0.55"/>
+    <g transform="translate(330 610)" fill="none" stroke="#AEBDCE" stroke-width="6" stroke-linejoin="round">
       <rect x="-75" y="-52" width="150" height="96" rx="8"/>
-      <path d="M-100 52 h200 l-14 18 h-172 z" fill="#cce0f0" fill-opacity="0.25"/>
+      <path d="M-100 52 h200 l-14 18 h-172 z" fill="#AEBDCE" fill-opacity="0.25"/>
     </g>
     <text class="label" x="330" y="745">Alice</text>
   </g>
   <g>
-    <rect class="box" x="1090" y="515" width="360" height="270" rx="28" stroke="#cce0f0" stroke-opacity="0.55"/>
-    <g transform="translate(1270 610)" fill="none" stroke="#cce0f0" stroke-width="6" stroke-linejoin="round">
+    <rect class="box" x="1090" y="515" width="360" height="270" rx="28" stroke="#AEBDCE" stroke-opacity="0.55"/>
+    <g transform="translate(1270 610)" fill="none" stroke="#AEBDCE" stroke-width="6" stroke-linejoin="round">
       <rect x="-75" y="-52" width="150" height="96" rx="8"/>
-      <path d="M-100 52 h200 l-14 18 h-172 z" fill="#cce0f0" fill-opacity="0.25"/>
+      <path d="M-100 52 h200 l-14 18 h-172 z" fill="#AEBDCE" fill-opacity="0.25"/>
     </g>
     <text class="label" x="1270" y="745">Bob</text>
   </g>
 
   <!-- Direct P2P download (the focus) -->
   <ellipse cx="800" cy="640" rx="260" ry="110" fill="url(#glow)"/>
-  <line x1="520" y1="640" x2="1060" y2="640" stroke="#FFC857" stroke-width="12" stroke-linecap="round" marker-end="url(#head)"/>
+  <line x1="520" y1="640" x2="1060" y2="640" stroke="#7FB2E5" stroke-width="12" stroke-linecap="round" marker-end="url(#head)"/>
   <g transform="translate(800 640)">
-    <circle r="62" fill="#011C40" stroke="#FFC857" stroke-width="5"/>
-    <path d="M-22 -32 h30 l16 16 v48 h-46 z" fill="#FFC857"/>
-    <path d="M8 -32 v16 h16" fill="none" stroke="#011C40" stroke-width="4"/>
-    <g stroke="#011C40" stroke-width="4" stroke-linecap="round">
+    <circle r="62" fill="#0A1422" stroke="#7FB2E5" stroke-width="5"/>
+    <path d="M-22 -32 h30 l16 16 v48 h-46 z" fill="#7FB2E5"/>
+    <path d="M8 -32 v16 h16" fill="none" stroke="#0A1422" stroke-width="4"/>
+    <g stroke="#0A1422" stroke-width="4" stroke-linecap="round">
       <line x1="-13" y1="0" x2="13" y2="0"/><line x1="-13" y1="12" x2="13" y2="12"/>
     </g>
   </g>
-  <text x="800" y="760" text-anchor="middle" font-size="40" font-weight="700" fill="#FFC857">direct P2P download</text>
+  <text x="800" y="760" text-anchor="middle" font-size="40" font-weight="700" fill="#7FB2E5">direct P2P download</text>
   <text class="sub" x="800" y="808">skips the server</text>
 </svg>
